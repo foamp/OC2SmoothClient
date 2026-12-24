@@ -44,20 +44,6 @@
 
 ---
 
-## 从源码编译
-
-需要安装 [.NET 8 SDK](https://dotnet.microsoft.com/)：
-
-```powershell
-# 运行单元测试（不需要游戏本体文件）
-dotnet test tests/OC2SmoothClient.Tests/OC2SmoothClient.Tests.csproj -c Release
-
-# 编译插件（将路径改成你的游戏安装目录）
-dotnet build src/OC2SmoothClient/OC2SmoothClient.csproj -c Release -p:OC2GameDir="C:\Program Files (x86)\Steam\steamapps\common\Overcooked! 2"
-```
-
----
-
 ## 许可协议
 
 本项目基于 [GPLv3](LICENSE) 协议开源，与《胡闹厨房 2》官方无关联。
